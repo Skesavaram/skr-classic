@@ -28,9 +28,9 @@ const notoSansTamil = Noto_Sans_Tamil({
 
 export const metadata: Metadata = {
   title:
-    "SKR Classic | Veld Grape Chutney (பிரண்டை தொக்கு) · Authentic Chidambaram Homemade Pickles",
+    "SKR Classic | Veld Grape Chutney (பிரண்டை தொக்கு) · Demo Project",
   description:
-    "Handcrafted in Chidambaram with tender Veld Grape stems (பிரண்டை), pure cold-pressed gingelly oil, and heirloom spices. Zero artificial preservatives. Good for digestion & rich in fiber.",
+    "Educational demo project, no real orders. Handcrafted in Chidambaram with tender Veld Grape stems (பிரண்டை), pure cold-pressed gingelly oil, and heirloom spices. Zero artificial preservatives. ",
   keywords: [
     "SKR Classic",
     "Veld Grape Chutney",
@@ -61,6 +61,9 @@ export default function RootLayout({
     >
       <body className="min-h-screen bg-[#fbf6ee] font-sans text-[#1c100b]">
         {children}
+        <div className="pointer-events-none fixed inset-x-0 bottom-0 z-40 bg-[#fde68a] px-3 py-1.5 text-center text-xs font-bold text-[#1c100b]">
+          Demo project for education only - no real orders
+        </div>
       </body>
     </html>
   )

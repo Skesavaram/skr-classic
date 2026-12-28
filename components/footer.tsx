@@ -145,7 +145,7 @@ export function Footer() {
                 </svg>
               </a>
               <a
-                href={`https://wa.me/${SKR_WHATSAPP_NUMBER}`}
+                href={`https://wa.me/${SKR_WHATSAPP_NUMBER}?text=${encodeURIComponent("Demo test - not a real order")}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Chat with SKR Classic on WhatsApp"
@@ -200,7 +200,7 @@ export function Footer() {
                 <MapPin className="mt-0.5 size-4 shrink-0 text-[#df671e]" />
                 <span>
                   SKR Classic Homemade Foods, Near East Car Street,
-                  Chidambaram, Cuddalore District, Tamil Nadu – 608001
+                  Chidambaram, Cuddalore District, Tamil Nadu – 608001 (sample address)
                 </span>
               </li>
               <li className="flex items-center gap-2.5">
@@ -215,7 +215,7 @@ export function Footer() {
                   href="mailto:orders@skrclassic.in"
                   className="hover:text-white"
                 >
-                  orders@skrclassic.in
+                  orders@skrclassic.in (sample)
                 </a>
               </li>
             </ul>
@@ -231,10 +231,10 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-[#e9d8c0]/60 sm:flex-row">
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 pb-8 text-xs text-[#e9d8c0]/60 sm:flex-row">
           <p>
             © {new Date().getFullYear()} SKR Classic · Chidambaram, Tamil Nadu.
-            All rights reserved.
+            Demo project - no real orders.
           </p>
           <p>100% Homemade · Pure Gingelly Oil · Zero Artificial Preservatives</p>
         </div>

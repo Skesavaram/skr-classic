@@ -8,10 +8,10 @@ export function TestimonialsSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <span className="inline-flex items-center gap-1 rounded-full bg-[#fffaf3] px-3.5 py-1 text-xs font-bold tracking-wider text-[#a6241b] uppercase ring-1 ring-[#e5d4be]">
-            Verified Pantry Favorites
+            Sample Reviews (Demo)
           </span>
           <h2 className="mt-3 font-heading text-3xl font-extrabold tracking-tight text-[#1c100b] sm:text-4xl">
-            Trusted by Families Across Tamil Nadu & Beyond
+            Example Customer Feedback
           </h2>
         </div>
 
@@ -38,7 +38,7 @@ export function TestimonialsSection() {
 
               <footer className="mt-6 border-t border-[#efe2d0] pt-4">
                 <p className="font-heading text-sm font-bold text-[#1c100b]">
-                  {review.author}
+                  {review.author} (Sample)
                 </p>
                 <p className="text-xs text-[#6b4e3d]">
                   {review.location} ·{" "}

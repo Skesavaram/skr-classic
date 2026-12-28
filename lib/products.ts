@@ -76,7 +76,7 @@ export const FLAGSHIP_PRODUCT: ProductItem = {
   description:
     "Slow-cooked tender Pirandai shoots infused in pure wood-pressed gingelly oil, sun-dried Guntur chillies, aged country tamarind, garlic, and roasted cumin. Zero artificial preservatives.",
   spiceLevel: "Medium",
-  highlight: "Rich in Natural Fiber & Gut-Friendly",
+  highlight: "Traditional Pirandai Recipe",
   pairing: "Hot Steamed Rice + Ghee, Idli, Dosa, Curd Rice",
   accentGradient: "from-[#2d5e36] via-[#234b2b] to-[#17331d]",
   lidColor: "#1d4425",
@@ -114,7 +114,7 @@ export const OTHER_PRODUCTS: ProductItem[] = [
     description:
       "Plump, aromatic country garlic cloves slow-simmered in rich tamarind reduction, roasted spices, and generous pure sesame oil until melt-in-mouth tender.",
     spiceLevel: "Medium",
-    highlight: "Heart-Healthy · Rich Aroma",
+    highlight: "Slow-Simmered · Rich Aroma",
     pairing: "Idli, Dosa, Chapathi & Steamed Rice",
     accentGradient: "from-[#9f231b] via-[#7f1d1d] to-[#5b1111]",
     lidColor: "#7f1d1d",
@@ -131,7 +131,7 @@ export const OTHER_PRODUCTS: ProductItem[] = [
     description:
       "Juicy thin-skinned country lemons naturally aged in earthen jars with turmeric and sea salt, then finished with aromatic South Indian tempering.",
     spiceLevel: "Mild",
-    highlight: "Digestive Zest · Aged 21 Days",
+    highlight: "Tangy Zest · Aged 21 Days",
     pairing: "Curd Rice, Khichdi, Upma & Travel Meals",
     accentGradient: "from-[#ca8a04] via-[#a16207] to-[#713f12]",
     lidColor: "#854d0e",
@@ -188,25 +188,22 @@ export const CORE_FEATURES = [
 
 export const PIRANDAI_HEALTH_PILLARS = [
   {
-    title: "Good for Digestion",
-    tamil: "செரிமான ஆரோக்கியம்",
-    summary:
-      "Naturally stimulates digestive enzymes, relieves bloating, and supports healthy appetite and gut comfort after rich meals.",
-    metric: "Gut Wellness",
+    title: "Tender Young Shoots",
+    tamil: "இளம் பிரண்டை",
+    summary: "Only young Pirandai stems are picked, cleaned and trimmed by hand.",
+    metric: "Harvest",
   },
   {
-    title: "Rich in Dietary Fiber",
-    tamil: "நார்ச்சத்து நிறைந்தது",
-    summary:
-      "Young Pirandai stems pack natural soluble and insoluble fiber that promotes smooth bowel regularity and lasting satiety.",
-    metric: "High Fiber",
+    title: "Slow Roasted",
+    tamil: "பக்குவமான வறுவல்",
+    summary: "Shoots and spices are roasted slowly in gingelly oil for a deep aroma.",
+    metric: "Cooking",
   },
   {
-    title: "Traditional Bone & Joint Vitality",
-    tamil: "எலும்பு மற்றும் மூட்டு வலிமை",
-    summary:
-      "Revered in Siddha & Ayurveda as 'Asthisamharaka' (bone-strengthener), prized across South Indian homes for active joints.",
-    metric: "Siddha Superfood",
+    title: "Traditional Taste",
+    tamil: "பாரம்பரிய சுவை",
+    summary: "A tangy, spicy thokku that goes well with rice, idli and dosa.",
+    metric: "Flavour",
   },
   {
     title: "Zero Artificial Preservatives",
@@ -223,11 +220,11 @@ export const HERO_INGREDIENTS: IngredientDetail[] = [
     name: "Tender Veld Grape Stems",
     tamilName: "இளம் பிரண்டை",
     botanicalOrOrigin: "Cissus quadrangularis · Handpicked",
-    role: "The Hero Superfood Base",
+    role: "The Hero Ingredient",
     benefits: [
-      "Rich in plant fiber, calcium & vitamin C",
-      "Supports healthy digestion & metabolism",
-      "Traditional South Indian bone & joint tonic",
+      "Picked young and tender",
+      "Hand-cleaned and trimmed",
+      "Gives the thokku its earthy taste",
     ],
     accent: "#2d5e36",
     iconName: "sprout",
@@ -240,7 +237,7 @@ export const HERO_INGREDIENTS: IngredientDetail[] = [
     role: "Natural Preservative & Aroma",
     benefits: [
       "Seals freshness naturally without chemicals",
-      "Rich in heart-friendly sesamol antioxidants",
+      "Cold wood-pressed sesame oil",
       "Deepens roasted spice aroma & shelf life",
     ],
     accent: "#c68b2c",
@@ -254,7 +251,7 @@ export const HERO_INGREDIENTS: IngredientDetail[] = [
     role: "Warmth & Crimson Color",
     benefits: [
       "Zero synthetic food dyes or chilli extracts",
-      "Natural capsaicin boosts digestive warmth",
+      "Gives warmth and a bright red colour",
       "Balanced spice heat suitable for daily meals",
     ],
     accent: "#a6241b",
@@ -265,11 +262,11 @@ export const HERO_INGREDIENTS: IngredientDetail[] = [
     name: "Aged Country Tamarind",
     tamilName: "பழைய புளி",
     botanicalOrOrigin: "Desi Tamarind Pulp",
-    role: "Tangy Balance & Gut Aid",
+    role: "Tangy Balance",
     benefits: [
       "Neutralizes Pirandai's natural oxalates cleanly",
       "Provides crisp tang & natural preservation",
-      "Rich in tartaric antioxidants & minerals",
+      "Balances the heat of the chillies",
     ],
     accent: "#7c3f18",
     iconName: "sparkles",
@@ -279,10 +276,10 @@ export const HERO_INGREDIENTS: IngredientDetail[] = [
     name: "Country Garlic & Cumin",
     tamilName: "பூண்டு & சீரகம்",
     botanicalOrOrigin: "Aromatic Tempering Core",
-    role: "Carminative Flavor Depth",
+    role: "Flavor Depth",
     benefits: [
-      "Cumin (Jeera) soothes acidity & gas",
-      "Garlic adds natural prebiotic nourishment",
+      "Roasted cumin adds warm aroma",
+      "Country garlic adds depth",
       "Creates unmistakable homestyle fragrance",
     ],
     accent: "#b45309",
@@ -295,7 +292,7 @@ export const HERO_INGREDIENTS: IngredientDetail[] = [
     botanicalOrOrigin: "Farm-Fresh Tempering",
     role: "Finishing Herbal Lift",
     benefits: [
-      "Packed with natural iron & phytonutrients",
+      "Freshly tempered curry leaves",
       "Adds crisp herbal finish in hot gingelly oil",
       "Complements steamed rice & ghee effortlessly",
     ],
@@ -314,7 +311,7 @@ export const TESTIMONIALS = [
   },
   {
     quote:
-      "My parents take a spoonful with hot rice and ghee every afternoon for digestion. Knowing there are zero preservatives makes it a staple in our pantry.",
+      "My parents take a spoonful with hot rice and ghee every afternoon. Knowing there are zero preservatives makes it a staple in our pantry.",
     author: "Karthik Raja",
     location: "Bengaluru",
     item: "Twin Value Pack + Garlic Pickle",

@@ -49,6 +49,7 @@ export function ProductSpotlight() {
   }
 
   const whatsappUrl = `https://wa.me/${SKR_WHATSAPP_NUMBER}?text=${encodeURIComponent(
+    "Demo test - not a real order. " +
     `Vanakkam SKR Classic! I would like to order ${quantity}x Veld Grape Chutney (பிரண்டை தொக்கு) - ${selectedVariant.weight} (₹${selectedVariant.price * quantity}).`
   )}`
 
@@ -185,9 +186,9 @@ export function ProductSpotlight() {
                   <Star key={i} className="size-4 fill-current" />
                 ))}
               </div>
-              <span className="font-semibold text-[#1c100b]">4.9 / 5</span>
+              <span className="font-semibold text-[#1c100b]">4.9 / 5 (Sample)</span>
               <span className="text-[#6b4e3d]">
-                Loved across Tamil Nadu & South India
+                Demo rating, not from real customers
               </span>
             </div>
 
@@ -195,15 +196,14 @@ export function ProductSpotlight() {
               Crafted in small home batches in Chidambaram using tender young{" "}
               <strong className="text-[#1c100b]">Veld Grape (Pirandai)</strong>{" "}
               stems, pure cold-pressed gingelly oil, sun-dried spices, and aged
-              country tamarind. Smooth, tangy, and aromatic—designed to nourish
-              digestion and elevate every everyday meal.
+              country tamarind. Smooth, tangy, and aromatic—made to elevate every everyday meal.
             </p>
 
             {/* Key Benefit Pills */}
             <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-2">
               {[
-                { icon: HeartPulse, text: "Good for Digestion & Gut" },
-                { icon: Sparkles, text: "Rich in Natural Fiber" },
+                { icon: HeartPulse, text: "Traditional Recipe" },
+                { icon: Sparkles, text: "Small-Batch Cooked" },
                 { icon: ShieldCheck, text: "Zero Artificial Preservatives" },
                 { icon: Flame, text: "Pure Chekku Gingelly Oil" },
               ].map((benefit) => {
