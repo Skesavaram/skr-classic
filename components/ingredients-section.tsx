@@ -70,16 +70,15 @@ export function IngredientsSection() {
           <div className="lg:col-span-7">
             <span className="inline-flex items-center gap-2 rounded-full border border-[#4ade80]/30 bg-[#2d5e36]/40 px-3.5 py-1 text-xs font-bold tracking-wider text-[#bbf7d0] uppercase">
               <Sprout className="size-3.5 text-[#4ade80]" />
-              Veld Grape (பிரண்டை) · Traditional Wellness
+              Veld Grape (பிரண்டை) · Traditional Recipe
             </span>
             <h2 className="mt-3 font-heading text-3xl font-extrabold tracking-tight text-[#fff9f0] sm:text-4xl">
-              Why Veld Grape (<span className="font-tamil text-[#f5d076]">பிரண்டை</span>) Is Tamil Nadu&apos;s Forgotten Superfood
+              Why Veld Grape (<span className="font-tamil text-[#f5d076]">பிரண்டை</span>) Is a Tamil Kitchen Favourite
             </h2>
           </div>
           <p className="text-sm leading-relaxed text-[#e9d8c0]/85 sm:text-base lg:col-span-5">
-            For centuries, Siddha kitchens in Chidambaram turned tender{" "}
-            <em>Cissus quadrangularis</em> stems into tangy thokku—making daily
-            digestive fiber, natural calcium, and joint support delicious.
+            For centuries, home kitchens in Chidambaram turned tender{" "}
+            <em>Cissus quadrangularis</em> stems into tangy thokku—a tangy side dish for everyday meals.
           </p>
         </div>
 

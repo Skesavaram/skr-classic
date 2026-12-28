@@ -44,7 +44,7 @@ export function OrderDrawer() {
     .join("\n")
 
   const whatsappHref = `https://wa.me/${SKR_WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    `Vanakkam SKR Classic Chidambaram!\n\nOrder Summary:\n${orderLines}\n\nSubtotal: ₹${subtotal}\nCourier: ${deliveryFee === 0 ? "FREE" : `₹${deliveryFee}`}\nTotal: ₹${total}\n\nCustomer Name: ${customerName || "Customer"}\nMobile: ${customerPhone || "-"}\nDelivery City & Pincode: ${customerCity || "-"}`
+    `Demo test - not a real order\n\nVanakkam SKR Classic Chidambaram!\n\nOrder Summary:\n${orderLines}\n\nSubtotal: ₹${subtotal}\nCourier: ${deliveryFee === 0 ? "FREE" : `₹${deliveryFee}`}\nTotal: ₹${total}\n\nCustomer Name: ${customerName || "Customer"}\nMobile: ${customerPhone || "-"}\nDelivery City & Pincode: ${customerCity || "-"}`
   )}`
 
   const handleConfirm = (e: React.FormEvent) => {

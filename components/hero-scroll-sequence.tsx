@@ -53,11 +53,11 @@ const STORY_BEATS: StoryBeat[] = [
     label: "03 · Jarred Hot",
     range: [0.54, 0.8],
     targetProgress: 0.62,
-    eyebrow: "ZERO ARTIFICIAL PRESERVATIVES · RICH IN FIBER",
+    eyebrow: "ZERO ARTIFICIAL PRESERVATIVES · SMALL BATCH",
     title: "Rich, Velvety Thokku Poured Into Sterilized Glass",
     tamil: "ரசாயனங்கள் இல்லாத தூய வீட்டுத் தயாரிப்பு",
     description:
-      "Slow-simmered to concentrate natural tang and gut-friendly fiber, bottled fresh in small batches right in Chidambaram.",
+      "Slow-simmered to concentrate natural tang, bottled fresh in small batches right in Chidambaram.",
   },
   {
     id: "final",
@@ -68,7 +68,7 @@ const STORY_BEATS: StoryBeat[] = [
     title: "Veld Grape Chutney — Ready for Your Table",
     tamil: "SKR கிளாசிக் பிரண்டை தொக்கு",
     description:
-      "Good for digestion, rich in natural fiber, and unforgettable with steaming hot rice & ghee, crispy dosa, or curd rice.",
+      "Tangy, aromatic, and unforgettable with steaming hot rice & ghee, crispy dosa, or curd rice.",
   },
 ]
 
